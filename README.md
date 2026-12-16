@@ -1,25 +1,44 @@
-# 💫 About Me:
-🔭 I’m currently working on building smart web apps for social impact.<br>👯 I’m looking to collaborate on innovative tech projects, especially in AI, ML, and full-stack development.<br>🤝 I’m looking for help with real-time databases and AI model integration.<br>🌱 I’m currently learning how to scale web apps using Firebase, Streamlit, and cloud services.<br>💬 Ask me about web development, hackathons, or using AI for social good.<br>⚡ Fun fact: I love turning real-world problems into rapid prototypes—powered by coffee and code!
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Pavan Mali. Full-Stack Developer / DevOps Enthusiast / Hackathon Builder.">
+</p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Building smart web apps for social impact. Collaborating on AI, ML, and full-stack development. Turning real-world problems into rapid prototypes — powered by coffee &amp; code! Full-stack developer &amp; hackathon builder creating scalable web apps with React, PHP &amp; Python. Ask me about web dev, hackathons, real-time databases, or AI for social good. Right now: scaling web apps with Firebase, Streamlit &amp; cloud services, plus CI/CD &amp; Jenkins.">
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/its_me_pavanmali) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pavan-mali-1808b6273/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Pavanmali0281?t=HnzB15UStRNWXgTInVS8-A&s=08) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavanmali0281@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/pavan-mali-1808b6273/"><img src="assets/link-1.svg" width="24%" alt="LinkedIn in/pavan-mali-1808b6273"></a>
+  <a href="https://x.com/Pavanmali0281"><img src="assets/link-2.svg" width="24%" alt="X @Pavanmali0281"></a>
+  <a href="https://www.instagram.com/its_me_pavanmali"><img src="assets/link-3.svg" width="24%" alt="Instagram @its_me_pavanmali"></a>
+  <a href="mailto:pavanmali0281@gmail.com"><img src="assets/link-4.svg" width="24%" alt="Email pavanmali0281@gmail.com"></a>
+</p>
 
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PAVAN2627&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PAVAN2627&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PAVAN2627&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://github.com/PAVAN2627/HackMates"><img src="assets/project-1.svg" width="49%" alt="HackMates: AI-powered hackathon platform connecting developers, designers, and innovators."></a>
+  <a href="https://github.com/PAVAN2627/Ecommerce_Website_MERN"><img src="assets/project-2.svg" width="49%" alt="Ecommerce_Website_MERN: Full-stack MERN e-commerce platform with customer, seller, and admin dashboards."></a>
+  <a href="https://github.com/PAVAN2627/MMCOE-Meeting-Managemenet"><img src="assets/project-3.svg" width="49%" alt="MMCOE-Meeting-Managemenet: AI-powered institutional meeting, minutes, and task management platform."></a>
+  <a href="https://github.com/PAVAN2627/RoomBridge"><img src="assets/project-4.svg" width="49%" alt="RoomBridge: AI-powered room rental and smart roommate matching platform."></a>
+  <a href="https://github.com/PAVAN2627/PharmaGen-AI"><img src="assets/project-5.svg" width="49%" alt="PharmaGen-AI: AI pharmacogenomic risk assessment analyzing VCF files with CPIC guidelines."></a>
+  <a href="https://github.com/PAVAN2627/AI-Powered-Career-Development-Hiring-Platform"><img src="assets/project-6.svg" width="49%" alt="AI-Powered-Career-Development-Hiring-Platform: CareerMitra: AI career guidance, resume optimization, and interview prep platform."></a>
+  <a href="https://github.com/PAVAN2627/DevnovateXHackWithIndia"><img src="assets/project-7.svg" width="49%" alt="DevnovateXHackWithIndia: Real-time hackathon platform connecting organizers and participants."></a>
+</p>
 
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: ts, js, react, py, php, nodejs, fastapi, express, mongodb, mysql, firebase, docker">
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=PAVAN2627&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=PAVAN2627&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=PAVAN2627&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="assets/tech-3d.svg" width="100%" alt="3D Tech Stack: Frontend, Backend & AI, Data & Cloud, DevOps & Core">
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=PAVAN2627&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="PAVAN2627's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PAVAN2627's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

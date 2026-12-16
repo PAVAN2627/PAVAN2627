@@ -1,0 +1,31 @@
+{
+  "username": "PAVAN2627",
+  "name": "Pavan Mali",
+  "accent": "#d7ff3c",
+  "roles": ["Full-Stack Developer", "DevOps Enthusiast", "Hackathon Builder"],
+  "chips": ["@PAVAN2627", "building in public"],
+  "headlines": [
+    "Building smart web apps for social impact.",
+    "Collaborating on AI, ML, and full-stack development.",
+    "Turning real-world problems into rapid prototypes — powered by coffee & code!"
+  ],
+  "about": "Full-stack developer & hackathon builder creating scalable web apps with React, PHP & Python. Ask me about web dev, hackathons, real-time databases, or AI for social good.",
+  "now": "scaling web apps with Firebase, Streamlit & cloud services, plus CI/CD & Jenkins.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/pavan-mali-1808b6273", "url": "https://www.linkedin.com/in/pavan-mali-1808b6273/"},
+    {"kind": "x", "label": "X", "handle": "@Pavanmali0281", "url": "https://x.com/Pavanmali0281"},
+    {"kind": "instagram", "label": "Instagram", "handle": "@its_me_pavanmali", "url": "https://www.instagram.com/its_me_pavanmali"},
+    {"kind": "email", "label": "Email", "handle": "pavanmali0281@gmail.com", "url": "mailto:pavanmali0281@gmail.com"}
+  ],
+  "work_subtitle": "featured repositories",
+  "projects": [
+    {"repo": "HackMates", "description": "AI-powered hackathon platform connecting developers, designers, and innovators.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "Ecommerce_Website_MERN", "description": "Full-stack MERN e-commerce platform with customer, seller, and admin dashboards.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "MMCOE-Meeting-Managemenet", "description": "AI-powered institutional meeting, minutes, and task management platform.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "RoomBridge", "description": "AI-powered room rental and smart roommate matching platform.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "PharmaGen-AI", "description": "AI pharmacogenomic risk assessment analyzing VCF files with CPIC guidelines.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "AI-Powered-Career-Development-Hiring-Platform", "description": "CareerMitra: AI career guidance, resume optimization, and interview prep platform.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "DevnovateXHackWithIndia", "description": "Real-time hackathon platform connecting organizers and participants.", "language": "TypeScript", "language_color": "#3178c6"}
+  ],
+  "tools": ["ts", "js", "react", "py", "php", "nodejs", "fastapi", "express", "mongodb", "mysql", "firebase", "docker"]
+}
